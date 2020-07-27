@@ -1,9 +1,19 @@
+![HappyAddons Banner](https://ps.w.org/happy-elementor-addons/assets/banner-1544x500.jpg)
+
 # Welcome to the HappyAddons wiki!
 
-Documentation: [HappyAddons Free](https://happyaddons.com/docs/happy-addons-for-elementor/) | [HappyAddons Pro](https://happyaddons.com/docs/happy-addons-for-elementor-pro/)
-Support: [Email](https://happyaddons.com/happy-support/) | [Contact Us](https://happyaddons.com/contact-us/)
-Website: [HappyAddons](https://happyaddons.com/)
-Demo: [HappyAddons Demo](https://demo.happyaddons.com/)
-Issue or bug reporting: [Report](https://github.com/weDevsOfficial/happy-elementor-addons/issues)
+[📥 Download HappyAddons](https://downloads.wordpress.org/plugin/happy-elementor-addons.zip)
 
-Thank you 🙂
+[📜 HappyAddons documentation](https://happyaddons.com/docs/)
+
+[📧 Email support](https://happyaddons.com/happy-support/)
+
+[🛎 Contact](https://happyaddons.com/contact-us/)
+
+[🌍 HappyAddons website](https://happyaddons.com/)
+
+[🖼 HappyAddons demo](https://demo.happyaddons.com/)
+
+[🐞 Report bug or issue](https://github.com/weDevsOfficial/happy-elementor-addons/issues)
+
+Thank you 😇
