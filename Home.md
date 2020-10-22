@@ -16,4 +16,4 @@
 
 [🐞 &nbsp; Report bug or issue](https://github.com/weDevsOfficial/happy-elementor-addons/issues)
 
-Thank you 😇
+Thank you 🙏
