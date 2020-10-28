@@ -6,6 +6,8 @@
 
 [📜 &nbsp; HappyAddons documentation](https://happyaddons.com/docs/)
 
+[🧀 &nbsp; Hooks](https://github.com/weDevsOfficial/happy-elementor-addons/wiki/Hooks)
+
 [📧 &nbsp; Email support](https://happyaddons.com/happy-support/)
 
 [🛎 &nbsp; Contact](https://happyaddons.com/contact-us/)
