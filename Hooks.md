@@ -42,6 +42,12 @@ add_filter( 'happyaddons/extensions/css_transform', '__return_false' );
 ```php
 add_filter( 'happyaddons/extensions/on_demand_cache', '__return_false' );
 ```
+
+### Equal Height `v2.17.0`
+```php
+add_filter( 'happyaddons/extensions/equal_height', '__return_false' );
+```
+
 ---
 
 ## Filter Hooks (PRO)
